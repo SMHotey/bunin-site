@@ -1443,43 +1443,6 @@
     "coverHeight": 614
   },
   {
-    "id": "moya-rossiya-stihi-i-rasskazy-o-rodine-7837377",
-    "productId": "7837377",
-    "title": "Моя Россия. Стихи и рассказы о Родине",
-    "format": "Бумажная книга",
-    "publisher": "РОСМЭН",
-    "isbn": "978-5-353-07469-4",
-    "pages": 256,
-    "coverType": "",
-    "productUrl": "https://www.chitai-gorod.ru/product/moya-rossiya-stihi-i-rasskazy-o-rodine-7837377",
-    "stores": [
-      "chitai-gorod"
-    ],
-    "links": [
-      {
-        "store": "chitai-gorod",
-        "url": "https://www.chitai-gorod.ru/r/mjhVo?erid=2W5zFHoxmiJ"
-      }
-    ],
-    "category": "Стихотворения",
-    "tags": [
-      "Стихотворения",
-      "РОСМЭН"
-    ],
-    "searchQuery": "Бунин Моя Россия. Стихи и рассказы о Родине",
-    "cover": "/img/books/moya-rossiya-stihi-i-rasskazy-o-rodine-7837377.jpg",
-    "coverWebp": "/img/books/moya-rossiya-stihi-i-rasskazy-o-rodine-7837377.webp",
-    "coverAlt": "Моя Россия. Стихи и рассказы о Родине — обложка издания",
-    "coverCredit": "Фото: Читай-город",
-    "price": 498,
-    "priceCurrency": "RUB",
-    "availability": "InStock",
-    "priceCheckedAt": "2026-11-13",
-    "annotation": "Только стихотворения: лирика разных лет, без прозы и поэм. 256 с., РОСМЭН.",
-    "coverWidth": 400,
-    "coverHeight": 533
-  },
-  {
     "id": "antonovskie-abloki-rasskazy-3155106",
     "productId": "3155106",
     "title": "Антоновские яблоки: Рассказы",
