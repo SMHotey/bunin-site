@@ -6,7 +6,7 @@
     "people": "2026-11-24",
     "timeline": "2026-11-24",
     "biography": "2026-11-02",
-    "publications": "2026-12-08",
+    "publications": "2026-12-09",
     "places": "2026-11-24",
     "legacy": "2026-11-24",
     "books": "2026-12-06",
@@ -53,7 +53,7 @@
     "content/publications/meliton-1900.md": "2026-11-12",
     "content/publications/velga-1895-razbor.md": "2026-11-12",
     "content/publications/ozorki-imenie-1883.md": "2026-11-13",
-    "content/publications/zolotoe-dno-1903.md": "2026-11-14",
+    "content/publications/zolotoe-dno-1903.md": "2026-12-09",
     "content/publications/teffi-i-bunin.md": "2026-11-17",
     "content/publications/kanun-kupaly-1903.md": "2026-11-18",
     "content/publications/svyataya-noch-1895.md": "2026-11-19",
@@ -69,7 +69,8 @@
     "content/publications/tishina-1901-razbor.md": "2026-12-03",
     "content/publications/pozdney-nochyu-1899-razbor.md": "2026-12-04",
     "content/publications/kreshchenskaya-noch-razbor.md": "2026-12-07",
-    "content/publications/koster-1902-tabor.md": "2026-12-08"
+    "content/publications/koster-1902-tabor.md": "2026-12-08",
+    "content/publications/zapustenie-1903-nad-okoy.md": "2026-12-09"
   },
   "note": "Даты последнего изменения по разделам. Обновляется скриптом scripts/last-updated.mjs из истории git; в CI без истории используется этот файл."
 }
