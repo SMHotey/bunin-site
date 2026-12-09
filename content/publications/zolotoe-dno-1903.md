@@ -13,7 +13,7 @@ imageAlt: "Василий Максимов. «Всё в прошлом»: ста
 imageCaption: "Василий Максимов. Всё в прошлом. 1889. Холст, масло. Государственная Третьяковская галерея"
 imageCredit: "Василий Максимов / Викисклад"
 imageLicense: "Public domain"
-imageSource: "https://commons.wikimedia.org/wiki/File:Maximov_Everything_In_The_Past.jpg"
+imageSource: "https://commons.wikimedia.org/wiki/File:Maximov_Everything_In_the_Past.jpg"
 imageW: "1100"
 imageH: "853"
 imageShape: "landscape"

@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08",
+  "generatedAt": "2026-12-09",
   "sections": {
     "structure": "2026-11-29",
     "works": "2026-11-01",
     "people": "2026-11-24",
     "timeline": "2026-11-24",
     "biography": "2026-11-02",
-    "publications": "2026-12-07",
+    "publications": "2026-12-08",
     "places": "2026-11-24",
     "legacy": "2026-11-24",
     "books": "2026-12-06",
@@ -68,7 +68,8 @@
     "content/publications/nad-gorodom-1900-razbor.md": "2026-12-01",
     "content/publications/tishina-1901-razbor.md": "2026-12-03",
     "content/publications/pozdney-nochyu-1899-razbor.md": "2026-12-04",
-    "content/publications/kreshchenskaya-noch-razbor.md": "2026-12-07"
+    "content/publications/kreshchenskaya-noch-razbor.md": "2026-12-07",
+    "content/publications/koster-1902-tabor.md": "2026-12-08"
   },
   "note": "Даты последнего изменения по разделам. Обновляется скриптом scripts/last-updated.mjs из истории git; в CI без истории используется этот файл."
 }
