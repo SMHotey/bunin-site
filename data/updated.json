@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-11",
   "sections": {
     "structure": "2026-12-09",
     "works": "2026-11-01",
     "people": "2026-11-24",
     "timeline": "2026-11-24",
     "biography": "2026-11-02",
-    "publications": "2026-12-09",
+    "publications": "2026-12-10",
     "places": "2026-11-24",
     "legacy": "2026-11-24",
     "books": "2026-12-06",
@@ -70,7 +70,8 @@
     "content/publications/pozdney-nochyu-1899-razbor.md": "2026-12-04",
     "content/publications/kreshchenskaya-noch-razbor.md": "2026-12-07",
     "content/publications/koster-1902-tabor.md": "2026-12-08",
-    "content/publications/zapustenie-1903-nad-okoy.md": "2026-12-09"
+    "content/publications/zapustenie-1903-nad-okoy.md": "2026-12-09",
+    "content/publications/igroki-1916-shtos.md": "2026-12-10"
   },
   "note": "Даты последнего изменения по разделам. Обновляется скриптом scripts/last-updated.mjs из истории git; в CI без истории используется этот файл."
 }
