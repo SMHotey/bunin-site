@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11",
+  "generatedAt": "2026-12-13",
   "sections": {
     "structure": "2026-12-09",
-    "works": "2026-11-01",
+    "works": "2026-12-11",
     "people": "2026-11-24",
     "timeline": "2026-11-24",
     "biography": "2026-11-02",
-    "publications": "2026-12-10",
+    "publications": "2026-12-11",
     "places": "2026-11-24",
     "legacy": "2026-11-24",
     "books": "2026-12-06",
@@ -56,7 +56,7 @@
     "content/publications/zolotoe-dno-1903.md": "2026-12-09",
     "content/publications/teffi-i-bunin.md": "2026-11-17",
     "content/publications/kanun-kupaly-1903.md": "2026-11-18",
-    "content/publications/svyataya-noch-1895.md": "2026-11-19",
+    "content/publications/svyataya-noch-1895.md": "2026-12-11",
     "content/publications/brak-anna-tsakni-syn.md": "2026-11-20",
     "content/publications/tuman-1901-razbor.md": "2026-11-21",
     "content/publications/vesti-s-rodiny-1893.md": "2026-11-23",
@@ -71,7 +71,8 @@
     "content/publications/kreshchenskaya-noch-razbor.md": "2026-12-07",
     "content/publications/koster-1902-tabor.md": "2026-12-08",
     "content/publications/zapustenie-1903-nad-okoy.md": "2026-12-09",
-    "content/publications/igroki-1916-shtos.md": "2026-12-10"
+    "content/publications/igroki-1916-shtos.md": "2026-12-10",
+    "content/publications/na-chuzhoy-storone-1893-razbor.md": "2026-12-11"
   },
   "note": "Даты последнего изменения по разделам. Обновляется скриптом scripts/last-updated.mjs из истории git; в CI без истории используется этот файл."
 }
