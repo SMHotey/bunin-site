@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-17",
   "sections": {
     "structure": "2026-12-13",
     "works": "2026-12-11",
     "people": "2026-11-24",
     "timeline": "2026-11-24",
-    "biography": "2026-11-02",
-    "publications": "2026-12-11",
-    "places": "2026-11-24",
-    "legacy": "2026-11-24",
+    "biography": "2026-12-14",
+    "publications": "2026-12-14",
+    "places": "2026-12-14",
+    "legacy": "2026-12-14",
     "books": "2026-12-11",
     "research": "2026-10-23",
     "versions": "2026-10-30",
@@ -60,7 +60,7 @@
     "content/publications/brak-anna-tsakni-syn.md": "2026-11-20",
     "content/publications/tuman-1901-razbor.md": "2026-11-21",
     "content/publications/vesti-s-rodiny-1893.md": "2026-11-23",
-    "content/publications/novaya-doroga-1901-razbor.md": "2026-11-24",
+    "content/publications/novaya-doroga-1901-razbor.md": "2026-12-14",
     "content/publications/na-dontse-1897-polnaia-redaktsiia.md": "2026-11-25",
     "content/publications/veneciia-1913-razbor.md": "2026-11-26",
     "content/publications/v-avguste-1901.md": "2026-11-27",
@@ -72,7 +72,8 @@
     "content/publications/koster-1902-tabor.md": "2026-12-08",
     "content/publications/zapustenie-1903-nad-okoy.md": "2026-12-09",
     "content/publications/igroki-1916-shtos.md": "2026-12-10",
-    "content/publications/na-chuzhoy-storone-1893-razbor.md": "2026-12-11"
+    "content/publications/na-chuzhoy-storone-1893-razbor.md": "2026-12-11",
+    "content/publications/sainte-genevieve-de-bois-mogila.md": "2026-12-14"
   },
   "note": "Даты последнего изменения по разделам. Обновляется скриптом scripts/last-updated.mjs из истории git; в CI без истории используется этот файл."
 }
