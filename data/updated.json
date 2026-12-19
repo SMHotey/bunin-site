@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-19",
   "sections": {
     "structure": "2026-12-13",
     "works": "2026-12-11",
     "people": "2026-11-24",
     "timeline": "2026-11-24",
     "biography": "2026-12-14",
-    "publications": "2026-12-17",
+    "publications": "2026-12-18",
     "places": "2026-12-14",
     "legacy": "2026-12-14",
     "books": "2026-12-11",
@@ -74,7 +74,8 @@
     "content/publications/igroki-1916-shtos.md": "2026-12-10",
     "content/publications/na-chuzhoy-storone-1893-razbor.md": "2026-12-11",
     "content/publications/sainte-genevieve-de-bois-mogila.md": "2026-12-14",
-    "content/publications/v-stepi-1889-razbor.md": "2026-12-17"
+    "content/publications/v-stepi-1889-razbor.md": "2026-12-17",
+    "content/publications/molodoy-korol-1916.md": "2026-12-18"
   },
   "note": "Даты последнего изменения по разделам. Обновляется скриптом scripts/last-updated.mjs из истории git; в CI без истории используется этот файл."
 }
