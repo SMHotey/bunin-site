@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-26",
   "sections": {
-    "structure": "2026-12-13",
+    "structure": "2026-12-22",
     "works": "2026-12-11",
     "people": "2026-11-24",
     "timeline": "2026-11-24",
     "biography": "2026-12-14",
-    "publications": "2026-12-19",
+    "publications": "2026-12-25",
     "places": "2026-12-14",
     "legacy": "2026-12-14",
-    "books": "2026-12-11",
+    "books": "2026-12-21",
     "research": "2026-10-23",
     "versions": "2026-10-30",
     "sources": "2026-10-22",
@@ -76,7 +76,12 @@
     "content/publications/sainte-genevieve-de-bois-mogila.md": "2026-12-14",
     "content/publications/v-stepi-1889-razbor.md": "2026-12-17",
     "content/publications/molodoy-korol-1916.md": "2026-12-18",
-    "content/publications/nasledstvo-1906-razbor.md": "2026-12-19"
+    "content/publications/nasledstvo-1906-razbor.md": "2026-12-19",
+    "content/publications/na-puti-iz-nazareta-1912-razbor.md": "2026-12-20",
+    "content/publications/na-dache-1895-razbor.md": "2026-12-21",
+    "content/publications/djordano-bruno-1906.md": "2026-12-22",
+    "content/publications/vir-1900-razbor.md": "2026-12-23",
+    "content/publications/alisafiya-1912.md": "2026-12-25"
   },
   "note": "Даты последнего изменения по разделам. Обновляется скриптом scripts/last-updated.mjs из истории git; в CI без истории используется этот файл."
 }
